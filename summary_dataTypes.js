@@ -1,4 +1,4 @@
-//  Primitive
+//  1. Primitive
 
 //  7 types : String, Number, Boolearn, null, undefined, Symbol, BigInt
 
@@ -35,3 +35,10 @@ const myFunction = function(){
 console.log(typeof anotherId);
 
 // https://262.ecma-international.org/5.1/#sec-11.4.3
+
+
+
+// =======================================
+
+// Stack (Primitive), Heap (Non-Primitive)
+
